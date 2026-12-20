@@ -27,7 +27,7 @@ import queue
 
 # ========== CONFIGURATION ==========
 # Get configuration from environment variables (SECURE)
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "9202044717:AAHIbsRuy9Ak7aqEQL6b8ID_fdkvFA5UDRo")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8496127413:AAFXFQ53IFuSDaBs56XCwpkeC3rukOw1zMs")
 if not BOT_TOKEN:
     for _alias in ("TELEGRAM_TOKEN", "TELEGRAM_BOT_TOKEN", "TOKEN", "API_TOKEN", "TG_BOT_TOKEN"):
         BOT_TOKEN = os.environ.get(_alias, "")
